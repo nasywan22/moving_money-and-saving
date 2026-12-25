@@ -1,4 +1,4 @@
-import type { formatBalasanPekerjaWeb } from "@sqlite.org/sqlite-wasm";
+import type { formatBalasanPekerjaWeb } from "@/types/tipe-data-pekerja-web";
 
 function lakukan_sesuatu_ketika_ada_panggilan_dari_kasir(event: MessageEvent<formatBalasanPekerjaWeb>) : void
 {

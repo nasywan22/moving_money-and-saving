@@ -1,0 +1,13 @@
+{
+  "extends"         : "./tsconfig.json",
+  "compilerOptions" : 
+  {
+    "lib"   : ["es2022", "webworker"],
+    "types" : [],
+    "paths" : 
+    {
+      "@/*" : ["./src/*"]
+    }
+  },
+  "include" : ["./src/backend/dapur/koki_sqlite/", "./src/backend/dapur/pengawas-koki/pengawas-koki-sqlite.ts"]
+}

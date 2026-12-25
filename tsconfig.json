@@ -1,5 +1,6 @@
 {
-  "files": [],
+  "exclude"   : ["./src/backend/dapur/koki_sqlite/", "./src/backend/dapur/pengawas-koki/pengawas-koki-sqlite.ts"],
+  "files"     : [],
   "references": [
     {
       "path": "./tsconfig.node.json"
@@ -9,6 +10,9 @@
     },
     {
       "path": "./tsconfig.vitest.json"
+    },
+    {
+      "path": "./tsconfig.koki.sqlite.json"
     }
   ]
 }
