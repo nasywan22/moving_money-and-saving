@@ -1,9 +1,7 @@
 <script setup lang="ts">
-  import { RouterView } from 'vue-router'
+import Beranda from './pages/pages/beranda.vue'
 </script>
 
 <template>
-  <RouterView />
+  <Beranda />
 </template>
-
-<style scoped></style>
