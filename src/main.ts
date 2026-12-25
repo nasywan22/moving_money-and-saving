@@ -1,6 +1,7 @@
 import { createApp } from 'vue'
 import { createPinia } from 'pinia'
 
+import './core.css'
 import App from './App.vue'
 import router from './pages/pusat-kendali-routing.ts'
 
